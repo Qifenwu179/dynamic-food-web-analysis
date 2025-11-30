@@ -40,3 +40,16 @@ typedef struct Org_struct {
     int* prey;
     int numPrey;
 } Org;
+
+
+---
+
+## 🎬 Demo Video (with audio explanation)
+
+👉 Video link: https://drive.google.com/file/d/1dVKOEBDnhnEWabTXh4OKTQ92e8CRoR7Q/view?usp=drive_link
+
+This short demo shows:
+- How to compile the project using gcc  
+- How to run the program with input files  
+- Example outputs for food web analysis  
+- Explanation of dynamic memory and food web logic  
